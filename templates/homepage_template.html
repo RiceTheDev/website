@@ -189,7 +189,14 @@
 
 <script>
     // old browser checking
-    if (!window.fetch || !window.Promise) {
+    var modernBrowser =
+        window.fetch &&
+        window.Promise &&
+        window.IntersectionObserver &&
+        window.WebSocket &&
+        document.querySelector;
+    
+    if (!modernBrowser) {
         document.getElementById("old-browser").style.display = "block";
     }
 </script>
