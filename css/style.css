@@ -1,11 +1,11 @@
 @font-face {
     font-family: Tahoma;
-    src: url("assets/tahoma.woff2");
+    src: url("/assets/tahoma.woff2");
 }
 
 @font-face {
     font-family: "Pixelated MS Sans Serif";
-    src: url("assets/ms_sans_serif.woff2");
+    src: url("/assets/ms_sans_serif.woff2");
 }
 
 body {
@@ -200,22 +200,179 @@ body {
     pointer-events: none;
 }
 
-#webamp {
+#webamp-container {
     position: fixed;
     bottom: 190px;
     right: 155px;
-    width: 0;
-    height: 0;
+    width: 275px;
+    height: 130px;
     z-index: 1000;
 }
 
+#guestbook {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    width: 290px;
+    z-index: 2;
+}
+
+#guestbook .w7-window-body {
+    padding: 8px;
+}
+
+.gb-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+    border-bottom: 1px solid #aaa;
+    margin-bottom: 8px;
+}
+
+.gb-header img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border: 1px solid #999;
+    padding: 2px;
+    background: white;
+}
+
+.gb-header div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.gb-header strong {
+    font-size: 13px;
+}
+
+.gb-header span {
+    font-size: 10px;
+    color: #555;
+}
+
+#guestbook-messages {
+    height: 190px;
+    overflow-y: auto;
+    background: rgba(255,255,255,.65);
+    border: 1px solid #999;
+    padding: 5px;
+}
+
+.gb-message {
+    margin-bottom: 8px;
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+}
+
+.gb-message-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+}
+
+.gb-message-info span {
+    color: #777;
+}
+
+.gb-message p {
+    margin: 4px 0 0;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+#guestbook-form {
+    margin-top: 8px;
+}
+
+#guestbook-form input,
+#guestbook-form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    font-family: Tahoma, sans-serif;
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+#guestbook-form textarea {
+    height: 55px;
+    resize: vertical;
+}
+
+.gb-form-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #666;
+}
+
+.gb-buddy {
+    width: 48px;
+    height: 48px;
+    padding: 3px;
+    background: linear-gradient(#fff, #dceaf4);
+    border: 1px solid #8ba9bd;
+    box-shadow: inset 0 0 0 1px white;
+}
+
+.gb-buddy img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    
+}
+
 @media (max-width: 768px) {
-    #webamp {
-        top: 200px;
-        left: 50%;
+    #main {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: fit-content;
+        margin: 30px auto;
+    }
+
+    #track {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 340px;
+        max-width: calc(100vw - 30px);
+        margin: 20px auto;
+    }
+
+    #guestbook {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 290px;
+        max-width: calc(100vw - 30px);
+        margin: 20px auto 40px;
+    }
+    #webamp-container {
+        position: relative;
+        top: auto;
+        left: auto;
         right: auto;
         bottom: auto;
-        width: 0;
-        height: 0;
+
+        width: 275px;
+        height: 130px;
+        max-width: calc(100vw - 30px);
+
+        margin: 80px auto 50px;
     }
 }
+/* @media (max-width: 720px) {
+    #webamp-container {
+        outline: 3px solid red !important;
+        background: rgba(255, 0, 0, 0.1) !important;
+    }
+} */
