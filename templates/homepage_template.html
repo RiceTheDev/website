@@ -180,13 +180,18 @@
         shut up and let me in!
     </a>
 </div>
-<script>
-    var modernBrowser =
+<script type="text/javascript">
+    var modernBrowser = false;
+
+    if (
         window.fetch &&
         window.Promise &&
         window.IntersectionObserver &&
         window.WebSocket &&
-        document.querySelector;
+        document.querySelector
+    ) {
+        modernBrowser = true;
+    }
 
     if (!modernBrowser) {
         document.getElementById("old-browser").style.display = "block";
