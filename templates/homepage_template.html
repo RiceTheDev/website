@@ -171,9 +171,28 @@
 
 
 <div id="webamp-container"></div>
+
+<div id="old-browser">
+    <h2>whoa, hey there old man!</h2>
+    <p>this version of my website is for modern browsers only!</p>
+    <p><a href="/old">visit the old version instead (no javascript)</a></p>
+    <a href="#" onclick="document.getElementById('old-browser').style.display='none'; return false;">
+        shut up and let me in!
+    </a>
+</div>
+
 </body>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/fetch/3.6.2/fetch.min.js"></script>
 <script src="https://unpkg.com/webamp@2.3.1/built/webamp.bundle.min.js"></script>
 <script src="/js/webamp.js"></script>
 <script src="/js/script.js"></script>
+
+<script>
+    // old browser checking
+    // if (!window.fetch || !window.Promise) {
+    if (1) {
+
+        document.getElementById("old-browser").style.display = "block";
+    }
+</script>
 </html>

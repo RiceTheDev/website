@@ -9,7 +9,7 @@
 }
 
 body {
-    font-family: Tahoma;
+    font-family: Tahoma, sans-serif;
     cursor: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgAgMAAAAOFJJnAAAAAXNSR0IB2cksfwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAlQTFRFAAAAAAAA////g93P0gAAAAN0Uk5T/wD/aewfvgAAAFpJREFUeJxjFHVgAANG1gAoQ9EEytDQhTK0XjtAGdEXoIzyLVBG3VoooyHbAcq4fQHCKEsMgZhTCVWsyK4LtUsZyhA1PQ3RFfoVxvhrfAGN8f8gVIoB6h46MgCudBzBJW3EcgAAAABJRU5ErkJggg==), default;
 }
 
@@ -111,24 +111,17 @@ body {
 }
 
 #musicname {
-    font-family: "Pixelated MS Sans Serif";
-
     font-size: 13px;
 }
 
 #musicartist {
-    font-family: "Pixelated MS Sans Serif";
-
     color: #444;
 }
 
 #musicalbum {
-    font-family: "Pixelated MS Sans Serif";
     color: #666;
     font-size: 10px;
 }
-
-
 
 .progress-container {
     margin-top: 12px;
@@ -154,7 +147,6 @@ body {
 }
 
 .progress-time {
-    font-family: "Pixelated MS Sans Serif";
     display: flex;
     justify-content: space-between;
     font-size: 10px;
@@ -376,3 +368,23 @@ body {
         background: rgba(255, 0, 0, 0.1) !important;
     }
 } */
+
+#old-browser {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+    background: #ece9d8;
+    color: #222;
+    font-family: Tahoma, sans-serif;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 40px 20px;
+}
+
+#old-browser a {
+    color: #0054e3;
+}
