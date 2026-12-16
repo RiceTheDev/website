@@ -117,10 +117,71 @@
       </div>
     </div>
 
-    <div id="webamp" style="z-index: 9999;"></div>
+    
+<div class="w7-window glass active" id="guestbook"
+     style="--w7-w-bg: #5ba56f;">
+
+    <div class="title-bar">
+        <div class="title-bar-text">guestbook</div>
+        <div class="title-bar-controls">
+            <button class="w7-button" aria-label="Minimize"></button>
+            <button class="w7-button" aria-label="Maximize"></button>
+            <button class="w7-button" aria-label="Close"></button>
+        </div>
+    </div>
+
+    <div class="w7-window-body">
+
+        <div class="gb-header">
+            <div class="gb-buddy"><img src="https://i.redd.it/67xiprjzuzod1.png" alt="msn buddy"></div>
+            <div>
+                <strong>guestbook</strong>
+                <span>leave me a message!</span>
+            </div>
+        </div>
+
+        <div id="guestbook-messages">
+
+            <!-- GENERATED MESSAGES START -->
+
+            
+            <div class="gb-message">
+                <div class="gb-message-info">
+                    <strong>raice</strong>
+                    <span>12/15/2026</span>
+                </div>
+                <p>hey, new feature, guestbooks and post comments!<br>this took a while to make, im quite satisfied with the result,<br><br>now yall can sign my guestbox! have fun lol</p>
+            </div>
+
+
+            <!-- GENERATED MESSAGES END -->
+
+        </div>
+
+        <form action="https://blog.raice.workers.dev/submit" method="POST" id="guestbook-form">
+            <input type="hidden" name="type" value="guestbook">
+
+            <input type="text" name="name"
+                   placeholder="your name..." maxlength="40" required>
+
+            <textarea name="message"
+                      placeholder="type a message..."
+                      maxlength="800" required></textarea>
+
+            <div class="gb-form-footer">
+                <span>say something!</span>
+                <button class="w7-button" type="submit">send</button>
+            </div>
+        </form>
+
+    </div>
+</div>
+
+
+<div id="webamp-container"></div>
 </body>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/fetch/3.6.2/fetch.min.js"></script>
-<script src="https://unpkg.com/webamp/built/webamp.bundle.min.js"></script>
+<script src="https://unpkg.com/webamp@2.3.1/built/webamp.bundle.min.js"></script>
 <script src="/js/webamp.js"></script>
 <script src="/js/script.js"></script>
 </html>
