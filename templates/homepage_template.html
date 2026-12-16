@@ -180,24 +180,22 @@
         shut up and let me in!
     </a>
 </div>
-
-</body>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/fetch/3.6.2/fetch.min.js"></script>
-<script src="https://unpkg.com/webamp@2.3.1/built/webamp.bundle.min.js"></script>
-<script src="/js/webamp.js"></script>
-<script src="/js/script.js"></script>
-
 <script>
-    // old browser checking
     var modernBrowser =
         window.fetch &&
         window.Promise &&
         window.IntersectionObserver &&
         window.WebSocket &&
         document.querySelector;
-    
+
     if (!modernBrowser) {
         document.getElementById("old-browser").style.display = "block";
     }
 </script>
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fetch/3.6.2/fetch.min.js"></script>
+
+<script src="https://unpkg.com/webamp@2.3.1/built/webamp.bundle.min.js"></script>
+<script src="/js/webamp.js"></script>
+<script src="/js/script.js"></script>
 </html>
